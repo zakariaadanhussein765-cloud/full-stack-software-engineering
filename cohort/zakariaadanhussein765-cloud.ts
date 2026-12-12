@@ -27,3 +27,4 @@ function introduce(member: CohortMember): string {
 }
 
 console.log(introduce(member));
+// Week 0: My first TypeScript cohort introduction.
